@@ -13,7 +13,7 @@ There are no recordings, no music, no voice and no stock pictures in this work. 
 The three animals
 -----------------
 
-Created with Meshy (https://www.meshy.ai), CC BY 4.0. Made on 29 December 2026 with Meshy 6 Lite, image to 3D, in the account of our entrant.
+Created with Meshy (https://www.meshy.ai), CC BY 4.0. Made on 29 December 2026 from clay pictures (Nano Banana Pro inside Meshy) with Meshy 6 Lite, image to 3D, in the account of our entrant.
 The same elephant, giraffe and crocodile also appear in our entry "Nobody Behind the Broom". The same crocodile also appears in our entry "Nobody Has a Chair" and in our film "Family Resemblance".
 What we changed: joined the corners that lay on each other, reduced the number of triangles, stood them on the floor, made them 1 high with the longest side along x, rounded the coordinates and packed them with meshoptimizer. The paint, the wood grain, the giraffe's spots, the pegs and the washing line are added by the code of the page.
 The changed files are under the same licence, CC BY 4.0.
